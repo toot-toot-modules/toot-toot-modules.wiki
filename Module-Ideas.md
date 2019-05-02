@@ -1,9 +1,9 @@
-Here are the list of module ideas:
-# Micro-tonal Quantizer
-# Word Generator
-# Center of Rampage
-# Bernoulli Gate
-# FSA/Gate Trigger/ Seq
-# Shift Register (Remake Turing Machine)
-# Beat Detector (Take an input and make a noise, or have a clock generating these)
-# Harmonizer (Quantizer that creates harmonies)
+# Here are the list of module ideas:
+1.  Micro-tonal Quantizer
+1.  Word Generator
+1.  Center of Rampage
+1.  Bernoulli Gate
+1.  FSA/Gate Trigger/ Seq
+1.  Shift Register (Remake Turing Machine)
+1.  Beat Detector (Take an input and make a noise, or have a clock generating these)
+1.  Harmonizer (Quantizer that creates harmonies)

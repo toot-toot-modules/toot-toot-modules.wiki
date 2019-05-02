@@ -1,5 +1,6 @@
 # Here are the list of module ideas:
 1.  Micro-tonal Quantizer
+1.  Clock
 1.  Word Generator
 1.  Center of Rampage
 1.  Bernoulli Gate
